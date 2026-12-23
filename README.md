@@ -87,6 +87,10 @@ The operational data is deliberately messy: duplicate rows, 20 spellings of 6 se
 - The operational file and the weekly file disagree on which outlets are "treated" (14 of 22). The A/B result is unaffected, but the difference-in-differences result would need the labels confirmed with real data.
 - Retention covers identified clients only, because walk-ins have no client ID.
 
+
 ## Tools
 
 Python, pandas, NumPy, SciPy, Matplotlib, Seaborn, Jupyter.
+
+## Author
+Shubham khatri / shubham7khatri
