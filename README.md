@@ -57,25 +57,6 @@ Every estimate has a 95% confidence interval (CI). pp means percentage points.
 
 The full reasoning for every decision is in the experiment design document.
 
-## Repository structure
-
-```
-.
-├── README.md
-├── notebooks/
-│   └── Salon_AB_Testing_Causal_Inference_Final.ipynb   # full analysis
-├── data/
-│   ├── salon_operational_300k.csv      # 300,000 appointments (+1,500 duplicates)
-│   ├── ab_experiment_12000.csv         # randomised experiment, 12,000 customers
-│   └── historical_did_40_weeks.csv     # 22 outlets x 40 weeks
-├── data_generation/
-│   ├── 01_generate_operational_data.py
-│   ├── 02_generate_ab_experiment.py
-│   └── 03_generate_historical_did.py
-└── docs/
-    ├── experiment_design_document.pdf
-    └── decision_memo.pdf
-```
 
 ## The three datasets
 
